@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Agent Setup | CohortCollab</title>
+    
+    <link rel="stylesheet" href="agent-dashboard.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="agent-container">
+        <div class="agent-card">
+            
+            <img src="assets/Al-logo.png" alt="AI Agent" class="agent-logo"> 
+            <h1>Welcome to Your AI Study Agent!</h1>
+            <p>Customize your session, set your context, and begin chatting.</p>
+
+            <form id="agent-setup-form" onsubmit="event.preventDefault(); saveAndRedirect();">
+
+                <div class="input-group">
+                    <label for="course-select"><i class="fas fa-graduation-cap"></i> Select Course</label>
+                    <select id="course-select" required>
+                        <option value="" disabled selected>Choose your area of study</option>
+                        <option value="Full Stack Development (FSD)">Full Stack Development (FSD)</option>
+                        <option value="AWS Cloud">AWS Cloud</option>
+                        <option value="Flutter">Flutter</option>
+                        <option value="Data Specialist">Data Specialist</option>
+                        <option value="ServiceNow">ServiceNow</option>
+                        <option value="Competitive Coding">Competitive Coding</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="level-select"><i class="fas fa-level-up-alt"></i> Select Level</label>
+                    <select id="level-select" required>
+                        <option value="" disabled selected>Choose your expertise level</option>
+                        <option value="Beginner">Beginner</option>
+                        <option value="Intermediate">Intermediate</option>
+                        <option value="Advanced">Advanced</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="agent-name"><i class="fas fa-robot"></i> Name Your Agent (Optional)</label>
+                    <input type="text" id="agent-name" placeholder="E.g., Professor Bot, Study Buddy">
+                </div>
+
+                <div class="input-group">
+                    <label for="file-upload"><i class="fas fa-file-upload"></i> Upload Context Files (Optional: .txt, .pdf, .xlsx)</label>
+                    <input type="file" id="file-upload" accept=".txt,.pdf,.xlsx" multiple>
+                    <p class="file-note">Upload notes, documents, or spreadsheets for the AI to reference.</p>
+                </div>
+
+                <button type="submit" class="gradient-btn start-chat-btn">
+                    <i class="fas fa-comment-dots"></i> Start Chat
+                </button>
+            </form>
+        </div>
+    </div>
+    
+    <script>
+        function saveAndRedirect() {
+            const course = document.getElementById('course-select').value;
+            const level = document.getElementById('level-select').value;
+            const agentName = document.getElementById('agent-name').value;
+
+            if (!course || !level) {
+                alert("Please select a Course and Level to start the chat.");
+                return;
+            }
+
+            // Save the context to local storage for the chat page to retrieve
+            localStorage.setItem('selectedCourse', course);
+            localStorage.setItem('selectedLevel', level);
+            localStorage.setItem('agentName', agentName || 'AI Study Agent');
+
+            // Redirect to the main chat page
+            window.location.href = 'chat-page.html'; 
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cohort Collab | Dashboard</title>
+    
+    <link rel="stylesheet" href="homepage.css"> 
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <nav class="top-nav">
+            <div class="logo">Cohort Collab</div>
+            <div class="main-menu">
+                <a href="#" class="nav-item active"><i class="fas fa-chart-line nav-icon"></i> Overview</a>
+                <a href="#" class="nav-item"><i class="fas fa-book nav-icon"></i> Study Plan</a>
+                <a href="#" class="nav-item"><i class="fas fa-users nav-icon"></i> Study Rooms</a>
+                <a href="#" class="nav-item"><i class="fas fa-trophy nav-icon"></i> Quizzes</a>
+            </div>
+            <div class="user-actions">
+                <div class="icon-badge">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge">3</span>
+                </div>
+                <div class="icon-badge">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+            </div>
+        </nav>
+
+        <div class="dashboard-content">
+            <div class="onboarding-card">
+
+                <div class="slideshow-container">
+                    
+                    <div class="my-slide fade" style="display: block;">
+                        <div class="slide-info">
+                            <div class="slide-number"><i class="fas fa-graduation-cap slide-icon"></i> Slide 1 of 4</div>
+                            <h2 class="slide-title">Welcome to Cohort Collab</h2>
+                            <p class="slide-text">Join a collaborative learning community where students connect, study, together, and achieve their goals. Learn together, grow together with peers who share your passion for knowledge.</p>
+                        </div>
+                        <div class="slide-image">
+                            <img src="assets/study-group.jpg" alt="Collaborative Learning">
+                        </div>
+                    </div>
+
+                    <div class="my-slide fade">
+                        <div class="slide-info">
+                            <div class="slide-number"><i class="fas fa-calendar-alt slide-icon"></i> Slide 2 of 4</div>
+                            <h2 class="slide-title">Study Plan</h2>
+                            <p class="slide-text">Track your overall progress with personalized study plans. Choose your course and follow weekly or monthly schedules complete with curated YouTube videos, helpful links, and comprehensive notes tailored to your learning path.</p>
+                        </div>
+                        <div class="slide-image">
+                            <img src="assets/study-plan.jpg" alt="Study Plan Charts">
+                        </div>
+                    </div>
+
+                    <div class="my-slide fade">
+                        <div class="slide-info">
+                            <div class="slide-number"><i class="fas fa-video slide-icon"></i> Slide 3 of 4</div>
+                            <h2 class="slide-title">Study Rooms</h2>
+                            <p class="slide-text">Connect with active learners in virtual study rooms. Join course-specific rooms with up to 4 members, see others' progress levels (beginner, intermediate, advanced), and collaborate via voice calls and screen sharing.</p>
+                        </div>
+                        <div class="slide-image">
+                            <img src="assets/study-room.jpg" alt="Virtual Study Room">
+                        </div>
+                    </div>
+
+                    <div class="my-slide fade">
+                        <div class="slide-info">
+                            <div class="slide-number"><i class="fas fa-trophy slide-icon"></i> Slide 4 of 4</div>
+                            <h2 class="slide-title">Quizzes & Challenges</h2>
+                            <p class="slide-text">Test your knowledge with AI-generated solo and group quizzes. Track your scores, compete on leaderboards, and maintain your daily streak. Challenge yourself and see how you rank among your peers!</p>
+                        </div>
+                        <div class="slide-image">
+                            <img src="assets/quizzes.jpg" alt="Quizzes and Challenges Interface">
+                        </div>
+                    </div>
+
+                    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+                    <div class="dot-indicators">
+                        <span class="dot active-dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                        <span class="dot" onclick="currentSlide(3)"></span>
+                        <span class="dot" onclick="currentSlide(4)"></span>
+                    </div>
+
+                </div>
+                </div>
+        </div>
+        </div>
+
+    <a href="agent-dashboard.html" class="floating-action-button">
+        <img src="assets/Al-logo.png" alt="AI Agent" style="width: 85%; height: 85%; border-radius: 50%; object-fit: contain;">
+    </a>
+    
+    <script src="homepage.js"></script> 
+</body>
+</html>

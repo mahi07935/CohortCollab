@@ -1,0 +1,127 @@
+/* agent-dashboard.css (FINAL: Blue, Green, Orange Theme) */
+:root {
+    /* Using a neutral light background to contrast the bold new colors */
+    --color-page-bg: #f5fafd; /* Very light blue background */
+    
+    /* New Theme Colors */
+    --color-blue: #007bff; /* Primary Blue Accent */
+    --color-green: #28a745; /* Secondary Green Accent */
+    --color-orange: #ffc107; /* Tertiary Orange Accent */
+    
+    --color-text: #333;
+    --color-card-shadow: rgba(0, 0, 0, 0.15);
+    
+    /* New Primary Gradient: Green to Blue (for primary buttons/accents) */
+    --gradient-primary: linear-gradient(90deg, var(--color-green), var(--color-blue)); 
+    /* Secondary Gradient: Blue/Orange (for subtle glow/visual contrast) */
+    --gradient-secondary: linear-gradient(135deg, #17a2b8, var(--color-orange));
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+
+body {
+    background-color: var(--color-page-bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.agent-container {
+    width: 90%;
+    max-width: 600px;
+}
+
+.agent-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 15px 40px var(--color-card-shadow);
+    text-align: center;
+}
+
+.agent-logo {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--color-blue); /* Using Blue for the main heading */
+    margin-bottom: 10px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Form and Input Styling */
+#agent-setup-form {
+    text-align: left;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--color-text);
+    font-size: 1em;
+}
+
+.input-group label i {
+    color: var(--color-green); /* Using Green for icons */
+    margin-right: 8px;
+}
+
+.input-group select,
+.input-group input[type="text"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+    appearance: none; 
+    /* Custom select arrow color matching the blue accent */
+    background: #fff url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%22292.4%22%3E%3Cpath%20fill%3D%22%23007bff%22%20d%3D%22M287%2069.96c-4.4-4.4-11.4-4.4-15.8%200l-123.4%20123.4-123.4-123.4c-4.4-4.4-11.4-4.4-15.8%200-4.4%204.4-4.4%2011.4%200%2015.8l131.3%20131.3c2.2%202.2%205.1%203.3%208.1%203.3s5.9-1.1%208.1-3.3l131.3-131.3c4.4-4.4%204.4-11.4%200-15.8z%22%2F%3E%3C%2Fsvg%3E') no-repeat right 15px center;
+    background-size: 12px;
+}
+
+.input-group input[type="file"] {
+    border: none;
+    padding: 0;
+    font-size: 0.9em;
+}
+
+.file-note {
+    font-size: 0.85em;
+    color: #999;
+    margin-top: 5px;
+}
+
+.gradient-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: var(--gradient-primary); /* Green to Blue Gradient */
+    color: white;
+    font-size: 1.1em;
+    font-weight: 700;
+    cursor: pointer;
+    /* Box shadow uses a mix of the colors for a nice glow */
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.4); 
+    transition: all 0.3s ease;
+    margin-top: 20px;
+}
+
+.gradient-btn:hover {
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.6); /* Shifts to the blue side on hover */
+    transform: translateY(-2px);
+}

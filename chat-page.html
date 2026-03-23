@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat with Your Agent | CohortCollab</title>
+    
+    <link rel="stylesheet" href="chat-page.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="chat-container">
+        <div class="chat-header">
+            <img src="assets/Al-logo.png" alt="AI Agent" class="header-logo"> 
+            <h2 id="agent-name-display">Your AI Agent</h2>
+            <div class="header-info">
+                <p class="context-pill">Course: <span id="current-course-display"></span></p>
+                <p class="context-pill">Level: <span id="current-level-display"></span></p>
+
+                <a href="agent-dashboard.html" class="end-session-btn"><i class="fas fa-undo-alt"></i> New Session</a>
+            </div>
+        </div>
+        
+        <div class="chat-messages" id="chat-window">
+            </div>
+
+        <div class="chat-input-area">
+            <input type="text" id="chat-input" placeholder="Ask your agent a question...">
+            <button id="send-btn"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="agent-dashboard.js"></script> 
+</body>
+</html>
